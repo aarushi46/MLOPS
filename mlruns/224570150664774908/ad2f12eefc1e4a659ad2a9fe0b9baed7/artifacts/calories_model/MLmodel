@@ -1,0 +1,21 @@
+artifact_path: calories_model
+flavors:
+  python_function:
+    data: data
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.tensorflow
+    python_version: 3.11.9
+  tensorflow:
+    code: null
+    data: data
+    keras_version: 2.19.0
+    model_type: keras
+    save_format: tf
+mlflow_version: 2.22.0
+model_size_bytes: 74533
+model_uuid: 03966228f03d43abb99670aedea98975
+prompts: null
+run_id: ad2f12eefc1e4a659ad2a9fe0b9baed7
+utc_time_created: '2025-08-25 06:38:23.095907'

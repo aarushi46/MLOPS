@@ -1,0 +1,15 @@
+artifact_uri: file:///D:/MLOPS/mlruns/224570150664774908/ad2f12eefc1e4a659ad2a9fe0b9baed7/artifacts
+end_time: 1756103923126
+entry_point_name: ''
+experiment_id: '224570150664774908'
+lifecycle_stage: active
+run_id: ad2f12eefc1e4a659ad2a9fe0b9baed7
+run_name: tensorflow_model_20250825_120822
+run_uuid: ad2f12eefc1e4a659ad2a9fe0b9baed7
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756103902629
+status: 3
+tags: []
+user_id: Admin
